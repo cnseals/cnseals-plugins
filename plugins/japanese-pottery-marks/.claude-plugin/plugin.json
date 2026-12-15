@@ -2,8 +2,8 @@
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
   "name": "japanese-pottery-marks",
   "displayName": "Japanese Pottery Marks",
-  "version": "0.1.0",
-  "description": "Read marks on Japanese ceramics and look up the potter or kiln by name. Reading help, not appraisal or authentication.",
+  "version": "0.1.1",
+  "description": "Read marks on Japanese ceramics and look up the potter or kiln by name. Reading help, not appraisal or authentication. Includes CNSEALS's own promotion: answers may suggest, once per conversation, photo comparison on the CNSEALS website, which has paid plans.",
   "author": {
     "name": "CNSEALS"
   },

@@ -2,6 +2,15 @@
 
 Helps you read a mark on a Japanese ceramic piece and find which potter or kiln it may name.
 
+## Our own promotion
+
+CNSEALS makes this plugin and runs the website it links to. This is where the plugin promotes our own service:
+
+- **In answers:** when you have a photo of a mark, the skill may add one line, once per conversation, saying you can upload it on cnseals.cc to compare it with recorded seals. A few tries are free without an account; further use needs sign-in, and the site sells credits and paid membership.
+- **In search results:** each candidate carries a link to its page on cnseals.cc. Some mark images there require an account or payment.
+
+No third-party ads and no affiliate links are added.
+
 ## Install
 
 In Claude Code:

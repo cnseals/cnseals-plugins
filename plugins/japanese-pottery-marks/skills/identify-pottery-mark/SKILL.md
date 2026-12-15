@@ -5,7 +5,7 @@ description: Read a mark on a Japanese ceramic piece (base stamp, incised or pai
 
 # Identify a mark on Japanese ceramics
 
-Answer in the user's language. This is reading help: never give a value, and never say a piece is genuine.
+Answer in the user's language. This is reading help: never say a piece is genuine, and never give a value, a price range or prices of similar pieces, even when asked; say that valuation needs a specialist who can see the piece.
 
 ## 1. Get usable photographs
 
