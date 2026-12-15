@@ -16,5 +16,9 @@
     "japanese",
     "marks",
     "antiques"
-  ]
+  ],
+  "repository": "https://github.com/cnseals/cnseals-plugins",
+  "supportUrl": "https://cnseals.cc/about",
+  "documentationUrl": "https://github.com/cnseals/cnseals-plugins/tree/main/plugins/japanese-pottery-marks",
+  "termsOfServiceUrl": "https://cnseals.cc/terms"
 }
