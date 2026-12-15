@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "cnseals": { "type": "http", "url": "https://cnseals.cc/api/mcp" }
+  }
+}

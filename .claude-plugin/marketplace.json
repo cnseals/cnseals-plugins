@@ -1,0 +1,13 @@
+{
+  "name": "cnseals",
+  "description": "Plugins for reading Japanese and Chinese artist marks, from CNSEALS.",
+  "owner": {
+    "name": "CNSEALS"
+  },
+  "plugins": [
+    {
+      "name": "japanese-pottery-marks",
+      "source": "./plugins/japanese-pottery-marks"
+    }
+  ]
+}
