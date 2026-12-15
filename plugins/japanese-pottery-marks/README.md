@@ -2,6 +2,16 @@
 
 Helps you read a mark on a Japanese ceramic piece and find which potter or kiln it may name.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install japanese-pottery-marks --marketplace cnseals/cnseals-plugins
+```
+
+The lookup service currently accepts requests from Claude's own servers only, so the two search tools work on claude.ai and not from Claude Code on your own machine. The reading skill works in both.
+
 ## What is inside
 
 - A skill that walks through photographing the mark, telling potter, kiln, decorator, retailer and export marks apart, reading the characters and checking the result.
